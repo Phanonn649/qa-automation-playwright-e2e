@@ -48,6 +48,4 @@ qa-automation-playwright-e2e/
 4. **Afficher le rapport d'exécution HTML :**
      ```bash
    npx playwright show-report
-  
-   npx playwright show-report
    ```
