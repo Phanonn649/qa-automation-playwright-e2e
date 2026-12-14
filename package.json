@@ -1,0 +1,12 @@
+{
+  "name": "qa-automation-playwright-e2e",
+  "version": "1.0.0",
+  "description": "Automatisation E2E avec Playwright (JavaScript - POM) et controle SQL",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
