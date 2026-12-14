@@ -12,22 +12,14 @@ Projet d'automatisation de Tests de Non-Régression (TNR) End-to-End sur l'appli
 
 ## 📂 Architecture du Projet
 
-qa-automation-playwright-e2e/
-├── .github/workflows/
-│   └── playwright.yml        # Pipeline CI/CD (exécution automatique)
-├── pages/                    # Page Object Model (sélecteurs et actions UI)
-│   ├── LoginPage.ts
-│   ├── ProductsPage.ts
-│   └── CheckoutPage.ts
-├── tests/                    # Scénarios de tests automatisés
-│   ├── auth.spec.ts          # Inscription, connexion valide/invalide
-│   └── order-flow.spec.ts    # Parcours d'achat complet & paiement
-├── data/                     # Jeux de données externalisés (JSON)
-│   └── users.json
-├── sql/                      # Scripts de contrôle base de données
-│   └── verify_orders.sql
-├── playwright.config.ts      # Configuration Playwright
-└── package.json
+* **`qa-automation-playwright-e2e/`**
+  * **`.github/workflows/playwright.yml`** — Pipeline CI/CD (exécution automatique)
+  * **`pages/`** — Page Object Model (`LoginPage.ts`, `ProductsPage.ts`, `CheckoutPage.ts`)
+  * **`tests/`** — Scénarios de tests automatisés (`auth.spec.ts`, `order-flow.spec.ts`)
+  * **`data/`** — Jeux de données externalisés (`users.json`)
+  * **`sql/`** — Scripts de contrôle base de données (`verify_orders.sql`)
+  * **`playwright.config.ts`** — Configuration Playwright
+  * **`package.json`** — Dépendances du projet
 
 ## 🚀 Installation et Exécution locale
 
