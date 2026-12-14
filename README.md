@@ -5,7 +5,7 @@
 Projet d'automatisation de Tests de Non-Régression (TNR) End-to-End sur l'application e-commerce **Automation Exercise**, couplé à un contrôle d'intégrité des données en **SQL (SQLite)** et une exécution continue via **GitHub Actions**.
 
 ## 🛠️ Stack Technique
-* **Framework :** Playwright (TypeScript)
+* **Framework :** Playwright (Javascript)
 * **Architecture :** Page Object Model (POM)
 * **Base de données :** SQLite (vérification de cohérence post-commande)
 * **CI/CD :** GitHub Actions
@@ -14,8 +14,8 @@ Projet d'automatisation de Tests de Non-Régression (TNR) End-to-End sur l'appli
 
 * **`qa-automation-playwright-e2e/`**
   * **`.github/workflows/playwright.yml`** — Pipeline CI/CD (exécution automatique)
-  * **`pages/`** — Page Object Model (`LoginPage.ts`, `ProductsPage.ts`, `CheckoutPage.ts`)
-  * **`tests/`** — Scénarios de tests automatisés (`auth.spec.ts`, `order-flow.spec.ts`)
+  * **`pages/`** — Page Object Model (`LoginPage.js`, `ProductsPage.js`, `CheckoutPage.js`)
+  * **`tests/`** — Scénarios de tests automatisés (`auth.spec.js`, `order-flow.spec.js`)
   * **`data/`** — Jeux de données externalisés (`users.json`)
   * **`sql/`** — Scripts de contrôle base de données (`verify_orders.sql`)
   * **`playwright.config.ts`** — Configuration Playwright
